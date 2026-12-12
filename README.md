@@ -1,8 +1,8 @@
 # The Cartographer's Lantern
 
 [![LIVE](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-![Rank](https://make.fun/badge/best-maze-game-20261212-1200/cryoras/makefun-best-maze-game/rank.svg)
-![Reward](https://make.fun/badge/best-maze-game-20261212-1200/cryoras/makefun-best-maze-game/reward.svg)
+![Rank](https://make.fun/badge/best-maze-game-20261212-1200/cryoras/makefun-best-maze-game-window/rank.svg)
+![Reward](https://make.fun/badge/best-maze-game-20261212-1200/cryoras/makefun-best-maze-game-window/reward.svg)
 
 An original, offline ink-and-parchment maze adventure. You are a cartographer carrying the last lantern through a living atlas. Every corridor you discover becomes a permanent part of your chart.
 
